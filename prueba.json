@@ -1,0 +1,15 @@
+{
+    "nombre": "Andrea Ponce",
+    "email": "andrea.ponce@voll.med",
+    "telefono": "123456789",
+    "documento": "12345656",
+    "especialidad": "Cardiologia",
+    "direccion": {
+        "calle": "Av. General Paz",
+        "numero": "1234",
+        "barrio": "Barrio",
+        "codigo_postal": "5894",
+        "ciudad": "San Isidro",
+        "estado": "Buenos Aires"
+    }
+}
