@@ -1,6 +1,6 @@
-package com.medvoll.api.medico;
+package com.medvoll.api.domain.medico;
 
-import com.medvoll.api.direccion.DatosDireccion;
+import com.medvoll.api.domain.direccion.DatosDireccion;
 
 import jakarta.validation.constraints.NotNull;
 

@@ -1,6 +1,6 @@
-package com.medvoll.api.medico;
+package com.medvoll.api.domain.medico;
 
-import com.medvoll.api.direccion.Direccion;
+import com.medvoll.api.domain.direccion.Direccion;
 
 import jakarta.persistence.Embedded;
 import jakarta.persistence.Entity;
